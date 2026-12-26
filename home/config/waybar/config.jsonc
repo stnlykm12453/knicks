@@ -1,0 +1,15 @@
+[
+  {
+    "layer": "top",
+    "position": "top",
+    "height": 10,
+    "spacing": 0,
+
+    "modules-center": [
+      "niri/workspaces"
+    ],
+    "niri/workspaces": {
+      "format": "",
+    },
+  },
+]
