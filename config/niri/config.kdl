@@ -95,8 +95,9 @@ overview {
 // Startup Applications
 // ─────────────────────────────────────────────────────────────
 
-spawn-sh-at-startup "swaybg -i ~/knicks/home/config/niri/bg.png -m tile"
+spawn-sh-at-startup "swaybg -i ~/knicks/config/niri/bg.png -m tile"
 spawn-sh-at-startup "easyeffects --service-mode --hide-window"
+spawn-sh-at-startup "waybar"
 
 // ─────────────────────────────────────────────────────────────
 // General Settings
@@ -112,24 +113,10 @@ screenshot-path "~/Pictures/Screenshots/Screenshot from %Y-%m-%d %H-%M-%S.png"
 // Window Rules
 // ─────────────────────────────────────────────────────────────
 
-// WezTerm
-window-rule {
-    match app-id=r#"^org\.wezfurlong\.wezterm$"#
-    default-column-width {}
-}
-
 // Firefox Picture-in-Picture
 window-rule {
     match app-id=r#"firefox$"# title="^Picture-in-Picture$"
     open-floating true
-}
-
-// Screen Capture Protection (Disabled)
-/-window-rule {
-    match app-id=r#"^org\.keepassxc\.KeePassXC$"#
-    match app-id=r#"^org\.gnome\.World\.Secrets$"#
-
-    block-out-from "screen-capture"
 }
 
 // Rounded Corners

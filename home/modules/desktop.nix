@@ -1,4 +1,4 @@
-{ pkgs, config, inputs, ... }:
+{ pkgs, config, ... }:
 
 {
   imports = [
@@ -7,10 +7,10 @@
   ];
   programs.foot.enable = true;
   programs.fuzzel.enable = true;
-  programs.swaylock.enable = true;
   programs.waybar.enable = true;
   services.mako.enable = true;
   services.polkit-gnome.enable = true;
+  programs.hyprlock.enable = true;
 
   home.packages = with pkgs; [
     xwayland-satellite
@@ -32,18 +32,18 @@
 
   xdg.configFile."niri/config.kdl".source =
     config.lib.file.mkOutOfStoreSymlink
-      "${config.home.homeDirectory}/knicks/home/config/niri/config.kdl";
+      "${config.home.homeDirectory}/knicks/config/niri/config.kdl";
 
   xdg.configFile."foot/foot.ini".source =
     config.lib.file.mkOutOfStoreSymlink
-      "${config.home.homeDirectory}/knicks/home/config/foot/foot.ini";
+      "${config.home.homeDirectory}/knicks/config/foot/foot.ini";
 
   xdg.configFile."fuzzel/fuzzel.ini".source =
     config.lib.file.mkOutOfStoreSymlink
-      "${config.home.homeDirectory}/knicks/home/config/fuzzel/fuzzel.ini";
+      "${config.home.homeDirectory}/knicks/config/fuzzel/fuzzel.ini";
 
   xdg.configFile."waybar".source =
     config.lib.file.mkOutOfStoreSymlink
-      "${config.home.homeDirectory}/knicks/home/config/waybar";
+      "${config.home.homeDirectory}/knicks/config/waybar";
 
 }

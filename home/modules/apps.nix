@@ -14,7 +14,6 @@
     };
   };
 
-
   home.packages = with pkgs; [
     (pkgs.discord.override { withMoonlight = true; })
     prismlauncher
@@ -22,6 +21,7 @@
     spotify
     bambu-studio
     spotdl
+    rustdesk
   ];
 
 }

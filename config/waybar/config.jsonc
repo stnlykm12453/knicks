@@ -1,0 +1,35 @@
+[
+  {
+    "layer": "top",
+    "position": "bottom",
+    "height": 5,
+    "spacing": 0,
+
+    "modules-left": [
+      "niri/workspaces"
+    ],
+    "modules-right": [
+      "battery"
+    ],
+    "niri/workspaces": {
+      "format": "",
+    },
+    "battery": {
+        "interval": 10,
+        "format": " ",
+        "tooltip-format": "{capacity}%",
+        "states": {
+            "p10": 10,
+            "p20": 20,
+            "p30": 30,
+            "p40": 40,
+            "p50": 50,
+            "p60": 60,
+            "p70": 70,
+            "p80": 80,
+            "p90": 90,
+            "p100": 100
+        }
+    }
+  },
+]
