@@ -12,13 +12,13 @@
         users.kombi = {
           home.stateVersion = "26.11";
           imports = [
-                      ../../home/modules/laptop.nix
+                      ../../home/modules/desktop.nix
                       ../../home/modules/small-games.nix
                     ];
         };
       };
     }
-    ../../modules/desktop.nix
+    ../../modules/laptop.nix
     ../../modules/audio.nix
   ];
 
