@@ -1,4 +1,4 @@
-{ inputs, nixpkgs, ... }:
+{ inputs, ... }:
 
 {
   imports = [
@@ -12,16 +12,15 @@
         users.kombi = {
           home.stateVersion = "26.11";
           imports = [
-                      ../../home/modules/desktop.nix
+                      ../../home/modules/common.nix
                       ../../home/modules/small-games.nix
                     ];
         };
       };
     }
-    ../../modules/laptop.nix
+    ../../modules/common.nix
     ../../modules/audio.nix
   ];
 
-  nixpkgs.config.allowUnfree = true;
   nixpkgs.hostPlatform = "x86_64-linux";
 }

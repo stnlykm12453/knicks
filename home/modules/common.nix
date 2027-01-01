@@ -11,6 +11,7 @@
   services.mako.enable = true;
   services.polkit-gnome.enable = true;
   programs.hyprlock.enable = true;
+  services.swayidle.enable = true;
 
   home.packages = with pkgs; [
     xwayland-satellite

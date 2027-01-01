@@ -98,6 +98,9 @@ overview {
 spawn-sh-at-startup "swaybg -i ~/knicks/config/niri/bg.png -m tile"
 spawn-sh-at-startup "easyeffects --service-mode --hide-window"
 spawn-sh-at-startup "waybar"
+spawn-sh-at-startup  r#"swayidle -w \
+    timeout 300 'hyprlock' \
+    timeout 600 'niri msg action power-off-monitors' \"#
 
 // ─────────────────────────────────────────────────────────────
 // General Settings
@@ -142,7 +145,7 @@ binds {
     }
 
     Super+Alt+L hotkey-overlay-title="Lock the Screen: swaylock" {
-        spawn "swaylock";
+        spawn "hyprlock";
     }
 
     // ── Audio Controls ───────────────────────────────────────
