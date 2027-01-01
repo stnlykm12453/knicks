@@ -24,6 +24,7 @@
     {
       nixosConfigurations = {
         lappy = mkHost "lappy";
+	desktop = mkHost "desktop";
       };
     };
 }

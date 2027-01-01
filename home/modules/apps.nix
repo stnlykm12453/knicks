@@ -19,7 +19,7 @@
     prismlauncher
     easyeffects
     spotify
-    bambu-studio
+    #bambu-studio
     spotdl
     rustdesk
   ];
